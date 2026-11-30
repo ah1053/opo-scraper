@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-23T17:40:52.959Z",
+    "generated_at": "2026-11-30T18:43:44.836Z",
     "total_opos": 57,
     "sources": {
       "opodata": {
@@ -302,12 +302,12 @@
         "total_donors_srtr": 719
       },
       "financials": {
-        "revenue": 95637641,
-        "expenses": 84798763,
+        "revenue": 83377123,
+        "expenses": 76808974,
         "oac_per_organ": null,
-        "ceo_compensation": 1524716,
-        "assets": 122865178,
-        "tax_year": 2023
+        "ceo_compensation": 1815484,
+        "assets": 134720909,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Timothy Brown",
@@ -445,12 +445,12 @@
         "total_donors_srtr": 966
       },
       "financials": {
-        "revenue": 155071859,
-        "expenses": 157658706,
+        "revenue": 160567000,
+        "expenses": 159444222,
         "oac_per_organ": null,
-        "ceo_compensation": 4661665,
-        "assets": 75711288,
-        "tax_year": 2023
+        "ceo_compensation": 4598914,
+        "assets": 73379796,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Janice Whaley",
@@ -596,12 +596,12 @@
         "total_donors_srtr": 341
       },
       "financials": {
-        "revenue": 155071859,
-        "expenses": 157658706,
+        "revenue": 160567000,
+        "expenses": 159444222,
         "oac_per_organ": null,
-        "ceo_compensation": 4661665,
-        "assets": 75711288,
-        "tax_year": 2023
+        "ceo_compensation": 4598914,
+        "assets": 73379796,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Sean Van Slyck",
@@ -702,12 +702,12 @@
         "total_donors_srtr": 1461
       },
       "financials": {
-        "revenue": 124586536,
-        "expenses": 121418253,
+        "revenue": 142795454,
+        "expenses": 128676640,
         "oac_per_organ": null,
-        "ceo_compensation": 4776317,
-        "assets": 141077500,
-        "tax_year": 2023
+        "ceo_compensation": 5176629,
+        "assets": 217331658,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Chowdary P Garimella",
@@ -901,12 +901,12 @@
         "total_donors_srtr": 343
       },
       "financials": {
-        "revenue": 1536662,
-        "expenses": 1725935,
+        "revenue": 2141532,
+        "expenses": 1849667,
         "oac_per_organ": null,
-        "ceo_compensation": 96101,
-        "assets": 6227611,
-        "tax_year": 2023
+        "ceo_compensation": 92305,
+        "assets": 6219574,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Jeff Trageser (no compensation data available)",
@@ -1030,12 +1030,12 @@
         "total_donors_srtr": 618
       },
       "financials": {
-        "revenue": 68450426,
-        "expenses": 65196045,
+        "revenue": 71594779,
+        "expenses": 65506168,
         "oac_per_organ": null,
-        "ceo_compensation": 2412330,
-        "assets": 115919125,
-        "tax_year": 2023
+        "ceo_compensation": 2395346,
+        "assets": 124051865,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Jennifer Prinz",
@@ -1656,12 +1656,12 @@
         "total_donors_srtr": 701
       },
       "financials": {
-        "revenue": 157150867,
-        "expenses": 141518110,
+        "revenue": 167670624,
+        "expenses": 156551520,
         "oac_per_organ": null,
-        "ceo_compensation": 4114954,
-        "assets": 269289075,
-        "tax_year": 2023
+        "ceo_compensation": 4852151,
+        "assets": 291620912,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Katherine Payne",
@@ -1781,12 +1781,12 @@
         "total_donors_srtr": 906
       },
       "financials": {
-        "revenue": 157150867,
-        "expenses": 141518110,
+        "revenue": 167670624,
+        "expenses": 156551520,
         "oac_per_organ": null,
-        "ceo_compensation": 4114954,
-        "assets": 269289075,
-        "tax_year": 2023
+        "ceo_compensation": 4852151,
+        "assets": 291620912,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Elizabeth Lehr",
@@ -1913,12 +1913,12 @@
         "total_donors_srtr": 106
       },
       "financials": {
-        "revenue": 23319528,
-        "expenses": 22476552,
+        "revenue": 32670030,
+        "expenses": 26120558,
         "oac_per_organ": null,
-        "ceo_compensation": 669152,
-        "assets": 21200624,
-        "tax_year": 2023
+        "ceo_compensation": 704833,
+        "assets": 28779508,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Leonard Licina",
@@ -2011,12 +2011,12 @@
         "total_donors_srtr": 290
       },
       "financials": {
-        "revenue": 35959317,
-        "expenses": 36361872,
+        "revenue": 38596714,
+        "expenses": 38798759,
         "oac_per_organ": null,
-        "ceo_compensation": 1318897,
-        "assets": 37434504,
-        "tax_year": 2023
+        "ceo_compensation": 1552154,
+        "assets": 37539629,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Suzanne Conrad",
@@ -2137,12 +2137,12 @@
         "total_donors_srtr": 1034
       },
       "financials": {
-        "revenue": 130785014,
-        "expenses": 127885144,
+        "revenue": 141730026,
+        "expenses": 136158688,
         "oac_per_organ": null,
-        "ceo_compensation": 3397953,
-        "assets": 151863603,
-        "tax_year": 2023
+        "ceo_compensation": 3549331,
+        "assets": 155290013,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Harry Wilkins",
@@ -2330,12 +2330,12 @@
         "total_donors_srtr": 976
       },
       "financials": {
-        "revenue": 92791792,
-        "expenses": 90448759,
+        "revenue": 112493202,
+        "expenses": 108179607,
         "oac_per_organ": null,
-        "ceo_compensation": 4792509,
-        "assets": 81256781,
-        "tax_year": 2023
+        "ceo_compensation": 5561735,
+        "assets": 85791521,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Kellie Tremain",
@@ -2573,12 +2573,12 @@
         "total_donors_srtr": 647
       },
       "financials": {
-        "revenue": 46916931,
-        "expenses": 45968547,
+        "revenue": 60534270,
+        "expenses": 57799078,
         "oac_per_organ": null,
-        "ceo_compensation": 1840947,
-        "assets": 52448835,
-        "tax_year": 2023
+        "ceo_compensation": 1773194,
+        "assets": 57339899,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Kelly Ranum",
@@ -2701,12 +2701,12 @@
         "total_donors_srtr": 1197
       },
       "financials": {
-        "revenue": 17510494,
-        "expenses": 17722092,
+        "revenue": 17515894,
+        "expenses": 18802375,
         "oac_per_organ": null,
-        "ceo_compensation": 397516,
-        "assets": 60534775,
-        "tax_year": 2023
+        "ceo_compensation": 427829,
+        "assets": 61817431,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Alexandra Glazier",
@@ -2915,12 +2915,12 @@
         "total_donors_srtr": 608
       },
       "financials": {
-        "revenue": 76694421,
-        "expenses": 77691155,
+        "revenue": 79583483,
+        "expenses": 78312990,
         "oac_per_organ": null,
-        "ceo_compensation": 3651834,
-        "assets": 81503718,
-        "tax_year": 2023
+        "ceo_compensation": 3848969,
+        "assets": 82365568,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Charles Alexander",
@@ -3029,12 +3029,12 @@
         "total_donors_srtr": 1111
       },
       "financials": {
-        "revenue": 107464982,
-        "expenses": 101872007,
+        "revenue": 117909648,
+        "expenses": 116464696,
         "oac_per_organ": null,
-        "ceo_compensation": 2315756,
-        "assets": 74298047,
-        "tax_year": 2023
+        "ceo_compensation": 2909760,
+        "assets": 78868914,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Ladora Dils",
@@ -3203,12 +3203,12 @@
         "total_donors_srtr": 564
       },
       "financials": {
-        "revenue": 100767153,
-        "expenses": 101971332,
+        "revenue": 82460485,
+        "expenses": 75927629,
         "oac_per_organ": null,
-        "ceo_compensation": 4260542,
-        "assets": 73182598,
-        "tax_year": 2023
+        "ceo_compensation": 3986138,
+        "assets": 75128019,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Kelly White",
@@ -3381,12 +3381,12 @@
         "total_donors_srtr": 628
       },
       "financials": {
-        "revenue": 95628041,
-        "expenses": 91638066,
+        "revenue": 108143652,
+        "expenses": 102625870,
         "oac_per_organ": null,
-        "ceo_compensation": 1508271,
-        "assets": 125006545,
-        "tax_year": 2023
+        "ceo_compensation": 1127393,
+        "assets": 133538293,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Kevin Lee",
@@ -3515,12 +3515,12 @@
         "total_donors_srtr": 282
       },
       "financials": {
-        "revenue": 25772862,
-        "expenses": 22837548,
+        "revenue": 25281243,
+        "expenses": 25921610,
         "oac_per_organ": null,
-        "ceo_compensation": 1005692,
-        "assets": 25612186,
-        "tax_year": 2023
+        "ceo_compensation": 2201360,
+        "assets": 24694464,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Kevin Stump",
@@ -3614,12 +3614,12 @@
         "total_donors_srtr": 761
       },
       "financials": {
-        "revenue": 82926635,
-        "expenses": 78633216,
+        "revenue": 94222888,
+        "expenses": 89124522,
         "oac_per_organ": null,
-        "ceo_compensation": 3837880,
-        "assets": 82448322,
-        "tax_year": 2023
+        "ceo_compensation": 4713787,
+        "assets": 88518813,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Jan Finn",
@@ -3850,12 +3850,12 @@
         "total_donors_srtr": 738
       },
       "financials": {
-        "revenue": 55897206,
-        "expenses": 52116235,
+        "revenue": 60095338,
+        "expenses": 58568744,
         "oac_per_organ": null,
-        "ceo_compensation": 0,
-        "assets": 73748869,
-        "tax_year": 2023
+        "ceo_compensation": 1681330,
+        "assets": 74048149,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Danielle Bumarch",
@@ -3986,12 +3986,12 @@
         "total_donors_srtr": 236
       },
       "financials": {
-        "revenue": 22715584,
-        "expenses": 21349159,
+        "revenue": 22450629,
+        "expenses": 24172890,
         "oac_per_organ": null,
-        "ceo_compensation": 728512,
-        "assets": 23674350,
-        "tax_year": 2024
+        "ceo_compensation": 795914,
+        "assets": 21322979,
+        "tax_year": 2025
       },
       "leadership": {
         "ceo": "Kyle Herber",
@@ -4097,12 +4097,12 @@
         "total_donors_srtr": 557
       },
       "financials": {
-        "revenue": 54219381,
-        "expenses": 48617885,
+        "revenue": 59609072,
+        "expenses": 52750420,
         "oac_per_organ": null,
-        "ceo_compensation": 3838745,
-        "assets": 61996298,
-        "tax_year": 2023
+        "ceo_compensation": 2828108,
+        "assets": 65068950,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Carolyn Welsh",
@@ -4332,12 +4332,12 @@
         "total_donors_srtr": 409
       },
       "financials": {
-        "revenue": 55663445,
-        "expenses": 53369390,
+        "revenue": 74737363,
+        "expenses": 70620965,
         "oac_per_organ": null,
-        "ceo_compensation": 2384325,
-        "assets": 33136759,
-        "tax_year": 2023
+        "ceo_compensation": 2630227,
+        "assets": 41067181,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Joseph Ferreira",
@@ -4535,12 +4535,12 @@
         "total_donors_srtr": 168
       },
       "financials": {
-        "revenue": 37750254,
-        "expenses": 37144770,
+        "revenue": 40413382,
+        "expenses": 39445624,
         "oac_per_organ": null,
-        "ceo_compensation": 1230676,
-        "assets": 36402335,
-        "tax_year": 2023
+        "ceo_compensation": 1736936,
+        "assets": 39911635,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Robert Gruenenfelder (No compensation data available)",
@@ -4643,12 +4643,12 @@
         "total_donors_srtr": 1169
       },
       "financials": {
-        "revenue": 81690830,
-        "expenses": 83669771,
+        "revenue": 93277152,
+        "expenses": 95415800,
         "oac_per_organ": null,
-        "ceo_compensation": 5946125,
-        "assets": 79827445,
-        "tax_year": 2023
+        "ceo_compensation": 5463492,
+        "assets": 76925749,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Leonard Achan",
@@ -4942,12 +4942,12 @@
         "total_donors_srtr": 509
       },
       "financials": {
-        "revenue": 79308005,
-        "expenses": 76721579,
+        "revenue": 39226937,
+        "expenses": 39369011,
         "oac_per_organ": null,
-        "ceo_compensation": 908116,
-        "assets": 60520629,
-        "tax_year": 2023
+        "ceo_compensation": 1335275,
+        "assets": 56068248,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Gordon Bowen",
@@ -5056,12 +5056,12 @@
         "total_donors_srtr": 304
       },
       "financials": {
-        "revenue": 34486544,
-        "expenses": 32696012,
+        "revenue": 28410740,
+        "expenses": 28364831,
         "oac_per_organ": null,
-        "ceo_compensation": 1394801,
-        "assets": 39084432,
-        "tax_year": 2023
+        "ceo_compensation": 1357331,
+        "assets": 40216157,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Matthew Wadsworth",
@@ -5152,12 +5152,12 @@
         "total_donors_srtr": 376
       },
       "financials": {
-        "revenue": 36279511,
-        "expenses": 37792277,
+        "revenue": 38433998,
+        "expenses": 40462894,
         "oac_per_organ": null,
-        "ceo_compensation": 1272945,
-        "assets": 27780267,
-        "tax_year": 2023
+        "ceo_compensation": 1377968,
+        "assets": 26226013,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Andrew Mullins",
@@ -5379,12 +5379,12 @@
         "total_donors_srtr": 506
       },
       "financials": {
-        "revenue": 35425470,
-        "expenses": 34573527,
+        "revenue": 42818875,
+        "expenses": 44294474,
         "oac_per_organ": null,
         "ceo_compensation": 0,
-        "assets": 13390351,
-        "tax_year": 2023
+        "assets": 14618808,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Jeffrey Orlowski",
@@ -5629,12 +5629,12 @@
         "total_donors_srtr": 1357
       },
       "financials": {
-        "revenue": 134455101,
-        "expenses": 126360792,
+        "revenue": 152878717,
+        "expenses": 147557181,
         "oac_per_organ": null,
-        "ceo_compensation": 2130425,
-        "assets": 140087921,
-        "tax_year": 2023
+        "ceo_compensation": 2245718,
+        "assets": 152212630,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Richard Hasz",
@@ -5879,12 +5879,12 @@
         "total_donors_srtr": 876
       },
       "financials": {
-        "revenue": 91886616,
-        "expenses": 83231367,
+        "revenue": 94060552,
+        "expenses": 90457634,
         "oac_per_organ": null,
         "ceo_compensation": 0,
-        "assets": 145896140,
-        "tax_year": 2023
+        "assets": 158288141,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Susan Stuart",
@@ -6032,12 +6032,12 @@
         "total_donors_srtr": 227
       },
       "financials": {
-        "revenue": 157150867,
-        "expenses": 141518110,
+        "revenue": 167670624,
+        "expenses": 156551520,
         "oac_per_organ": null,
-        "ceo_compensation": 4114954,
-        "assets": 269289075,
-        "tax_year": 2023
+        "ceo_compensation": 4852151,
+        "assets": 291620912,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Guillermina Sanchez",
@@ -6138,12 +6138,12 @@
         "total_donors_srtr": 534
       },
       "financials": {
-        "revenue": 39736717,
-        "expenses": 39013446,
+        "revenue": 49344639,
+        "expenses": 43974330,
         "oac_per_organ": null,
-        "ceo_compensation": 1069507,
-        "assets": 53102154,
-        "tax_year": 2023
+        "ceo_compensation": 1159797,
+        "assets": 58065348,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "David DeStefano",
@@ -6247,12 +6247,12 @@
         "total_donors_srtr": 994
       },
       "financials": {
-        "revenue": 125555822,
-        "expenses": 112326283,
+        "revenue": 135984984,
+        "expenses": 132444052,
         "oac_per_organ": null,
-        "ceo_compensation": 1724325,
-        "assets": 125461027,
-        "tax_year": 2023
+        "ceo_compensation": 1653960,
+        "assets": 132069084,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Jill Grandas",
@@ -6383,12 +6383,12 @@
         "total_donors_srtr": 210
       },
       "financials": {
-        "revenue": 17547753,
-        "expenses": 17160230,
+        "revenue": 18615053,
+        "expenses": 20305179,
         "oac_per_organ": null,
-        "ceo_compensation": 351363,
-        "assets": 12996569,
-        "tax_year": 2023
+        "ceo_compensation": 1068931,
+        "assets": 14497262,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Kim Van Frank",
@@ -6501,12 +6501,12 @@
         "total_donors_srtr": 939
       },
       "financials": {
-        "revenue": 94078178,
-        "expenses": 89394664,
+        "revenue": 104117543,
+        "expenses": 99448560,
         "oac_per_organ": null,
-        "ceo_compensation": 2272397,
-        "assets": 89424842,
-        "tax_year": 2022
+        "ceo_compensation": 2225604,
+        "assets": 104711654,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Kevin Myer",
@@ -6685,12 +6685,12 @@
         "total_donors_srtr": 518
       },
       "financials": {
-        "revenue": 35873310,
-        "expenses": 32551896,
+        "revenue": 40783517,
+        "expenses": 38027589,
         "oac_per_organ": null,
-        "ceo_compensation": 1419507,
-        "assets": 45686335,
-        "tax_year": 2023
+        "ceo_compensation": 1258598,
+        "assets": 50822400,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Joseph Nespral",
@@ -6828,12 +6828,12 @@
         "total_donors_srtr": 1068
       },
       "financials": {
-        "revenue": 90748016,
-        "expenses": 83674717,
+        "revenue": 104988685,
+        "expenses": 95834550,
         "oac_per_organ": null,
-        "ceo_compensation": 1582889,
-        "assets": 102611655,
-        "tax_year": 2023
+        "ceo_compensation": 1802388,
+        "assets": 112484098,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Bradley L Adams",
@@ -7021,12 +7021,12 @@
         "total_donors_srtr": 400
       },
       "financials": {
-        "revenue": 51784276,
-        "expenses": 48805789,
+        "revenue": 60953937,
+        "expenses": 56854231,
         "oac_per_organ": null,
-        "ceo_compensation": 3269024,
-        "assets": 28873428,
-        "tax_year": 2023
+        "ceo_compensation": 4684883,
+        "assets": 33939052,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Tracy Schmidt",
@@ -7145,12 +7145,12 @@
         "total_donors_srtr": 557
       },
       "financials": {
-        "revenue": 535478299,
-        "expenses": 520247214,
+        "revenue": 598564898,
+        "expenses": 580539536,
         "oac_per_organ": null,
-        "ceo_compensation": 5284452,
-        "assets": 637718043,
-        "tax_year": 2023
+        "ceo_compensation": 6473802,
+        "assets": 650791984,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Rony Thomas",
@@ -7294,12 +7294,12 @@
         "total_donors_srtr": 853
       },
       "financials": {
-        "revenue": 79449834,
-        "expenses": 72606506,
+        "revenue": 85426799,
+        "expenses": 85714236,
         "oac_per_organ": null,
-        "ceo_compensation": 965507,
-        "assets": 50016608,
-        "tax_year": 2023
+        "ceo_compensation": 1221256,
+        "assets": 49149180,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Santokh Gill",
@@ -7440,12 +7440,12 @@
         "total_donors_srtr": 254
       },
       "financials": {
-        "revenue": 235204492,
-        "expenses": 230968624,
+        "revenue": 281020247,
+        "expenses": 263641087,
         "oac_per_organ": null,
-        "ceo_compensation": 4124800,
-        "assets": 188812448,
-        "tax_year": 2023
+        "ceo_compensation": 4364390,
+        "assets": 213041862,
+        "tax_year": 2024
       },
       "leadership": {
         "ceo": "Chris Miskel",
