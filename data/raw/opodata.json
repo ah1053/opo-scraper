@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "opodata.org",
-    "fetched_at": "2026-12-07T18:47:14.895Z",
+    "fetched_at": "2026-12-15T00:58:06.546Z",
     "total_opos": 57,
     "data_year": 2023
   },
@@ -16,9 +16,9 @@
         "region": "AL"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -31,8 +31,8 @@
           "hispanic": 11.1,
           "asian": null
         },
-        "shadow_deaths": null,
-        "rank": 21,
+        "shadow_deaths": 73,
+        "rank": 36,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -89,7 +89,7 @@
         "region": "AR: Most of AR"
       },
       "cms_status": {
-        "tier": 3,
+        "tier": 2,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -104,8 +104,8 @@
           "hispanic": null,
           "asian": null
         },
-        "shadow_deaths": 71,
-        "rank": 48,
+        "shadow_deaths": 14,
+        "rank": 31,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -177,8 +177,8 @@
           "hispanic": 15.2,
           "asian": 2.7
         },
-        "shadow_deaths": 52,
-        "rank": 17,
+        "shadow_deaths": 169,
+        "rank": 41,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -250,8 +250,8 @@
           "hispanic": 16.3,
           "asian": 8.5
         },
-        "shadow_deaths": 49,
-        "rank": 32,
+        "shadow_deaths": 51,
+        "rank": 24,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -325,7 +325,7 @@
           "asian": 4.8
         },
         "shadow_deaths": null,
-        "rank": 16,
+        "rank": 22,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -382,7 +382,7 @@
         "region": "CA: Los Angeles"
       },
       "cms_status": {
-        "tier": 2,
+        "tier": 3,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -397,8 +397,8 @@
           "hispanic": 12.6,
           "asian": 5.6
         },
-        "shadow_deaths": 2,
-        "rank": 33,
+        "shadow_deaths": 278,
+        "rank": 38,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -471,7 +471,7 @@
           "asian": 12.5
         },
         "shadow_deaths": null,
-        "rank": 11,
+        "rank": 13,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -543,8 +543,8 @@
           "hispanic": 12.5,
           "asian": 8.6
         },
-        "shadow_deaths": 83,
-        "rank": 2,
+        "shadow_deaths": null,
+        "rank": 14,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -617,7 +617,7 @@
           "hispanic": 18.8,
           "asian": 14.3
         },
-        "shadow_deaths": 243,
+        "shadow_deaths": 271,
         "rank": 45,
         "discard_rates": {
           "kidney": null,
@@ -677,9 +677,9 @@
         "region": "FL: Eastern"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -693,7 +693,7 @@
           "asian": 10.8
         },
         "shadow_deaths": null,
-        "rank": 22,
+        "rank": 19,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -765,7 +765,7 @@
           "hispanic": 8.4,
           "asian": 3.2
         },
-        "shadow_deaths": 332,
+        "shadow_deaths": 391,
         "rank": 54,
         "discard_rates": {
           "kidney": null,
@@ -838,8 +838,8 @@
           "hispanic": 14.9,
           "asian": null
         },
-        "shadow_deaths": 142,
-        "rank": 39,
+        "shadow_deaths": 77,
+        "rank": 37,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -911,8 +911,8 @@
           "hispanic": 15.9,
           "asian": 3.7
         },
-        "shadow_deaths": 2,
-        "rank": 41,
+        "shadow_deaths": 43,
+        "rank": 28,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -969,9 +969,9 @@
         "region": "GA: Most of GA; SC: Catoosa, Dade, and Walker Counties"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 3,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -984,8 +984,8 @@
           "hispanic": 16.7,
           "asian": 10.5
         },
-        "shadow_deaths": null,
-        "rank": 20,
+        "shadow_deaths": 266,
+        "rank": 44,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1043,7 +1043,7 @@
         "region": "HI"
       },
       "cms_status": {
-        "tier": 2,
+        "tier": 3,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -1058,7 +1058,7 @@
           "hispanic": 3,
           "asian": 6.2
         },
-        "shadow_deaths": null,
+        "shadow_deaths": 7,
         "rank": null,
         "discard_rates": {
           "kidney": null,
@@ -1132,7 +1132,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 31,
+        "rank": 17,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1190,9 +1190,9 @@
         "region": "IL: Most of IL; IN: Northwest"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -1205,8 +1205,8 @@
           "hispanic": 17.5,
           "asian": 10.4
         },
-        "shadow_deaths": null,
-        "rank": 35,
+        "shadow_deaths": 58,
+        "rank": 26,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1280,7 +1280,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 13,
+        "rank": 2,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1337,9 +1337,9 @@
         "region": "KY: Most of KY; IN: Southern; WV: Western; OH: Lawrence County"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -1352,8 +1352,8 @@
           "hispanic": null,
           "asian": null
         },
-        "shadow_deaths": null,
-        "rank": 26,
+        "shadow_deaths": 34,
+        "rank": 29,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1413,9 +1413,9 @@
         "region": "LA"
       },
       "cms_status": {
-        "tier": 3,
+        "tier": 1,
         "cycle_year": 2023,
-        "at_risk": true
+        "at_risk": false
       },
       "metrics": {
         "donation_rate": null,
@@ -1428,8 +1428,8 @@
           "hispanic": 11.9,
           "asian": null
         },
-        "shadow_deaths": 187,
-        "rank": 38,
+        "shadow_deaths": null,
+        "rank": 11,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1501,8 +1501,8 @@
           "hispanic": 19.6,
           "asian": 6.1
         },
-        "shadow_deaths": 204,
-        "rank": 44,
+        "shadow_deaths": 142,
+        "rank": 35,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1579,7 +1579,7 @@
           "hispanic": 10.8,
           "asian": 7.7
         },
-        "shadow_deaths": 243,
+        "shadow_deaths": 271,
         "rank": 45,
         "discard_rates": {
           "kidney": null,
@@ -1637,9 +1637,9 @@
         "region": "MI: Most of MI"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -1652,8 +1652,8 @@
           "hispanic": 11.7,
           "asian": 9.1
         },
-        "shadow_deaths": null,
-        "rank": 30,
+        "shadow_deaths": 153,
+        "rank": 42,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1725,7 +1725,7 @@
           "hispanic": 14.7,
           "asian": 5.9
         },
-        "shadow_deaths": 52,
+        "shadow_deaths": 131,
         "rank": 43,
         "discard_rates": {
           "kidney": null,
@@ -1802,7 +1802,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 6,
+        "rank": 4,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1861,7 +1861,7 @@
         "region": "MS: Most of MS"
       },
       "cms_status": {
-        "tier": 2,
+        "tier": 3,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -1876,8 +1876,8 @@
           "hispanic": null,
           "asian": null
         },
-        "shadow_deaths": 11,
-        "rank": 42,
+        "shadow_deaths": 119,
+        "rank": 49,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -1950,7 +1950,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 7,
+        "rank": 6,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2024,7 +2024,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 4,
+        "rank": 10,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2082,7 +2082,7 @@
         "region": "NC: Eastern and Central; VA: Pittsylvania, Danville Counties"
       },
       "cms_status": {
-        "tier": 2,
+        "tier": 3,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -2097,8 +2097,8 @@
           "hispanic": 26.2,
           "asian": 15.6
         },
-        "shadow_deaths": 91,
-        "rank": 37,
+        "shadow_deaths": 266,
+        "rank": 46,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2172,7 +2172,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 3,
+        "rank": 5,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2246,7 +2246,7 @@
           "asian": 3
         },
         "shadow_deaths": null,
-        "rank": 19,
+        "rank": 21,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2318,8 +2318,8 @@
           "hispanic": 10.1,
           "asian": null
         },
-        "shadow_deaths": 106,
-        "rank": 46,
+        "shadow_deaths": 128,
+        "rank": 53,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2392,7 +2392,7 @@
           "asian": 21.8
         },
         "shadow_deaths": null,
-        "rank": 9,
+        "rank": 12,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2465,7 +2465,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 12,
+        "rank": 1,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2524,7 +2524,7 @@
         "region": "NY: Central"
       },
       "cms_status": {
-        "tier": 2,
+        "tier": 3,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -2539,8 +2539,8 @@
           "hispanic": 7.7,
           "asian": null
         },
-        "shadow_deaths": 27,
-        "rank": 52,
+        "shadow_deaths": 80,
+        "rank": 51,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2597,9 +2597,9 @@
         "region": "NY: Southern (NYC); PA: Pike County"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -2612,8 +2612,8 @@
           "hispanic": 12.1,
           "asian": 7.1
         },
-        "shadow_deaths": null,
-        "rank": 34,
+        "shadow_deaths": 45,
+        "rank": 24,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2686,8 +2686,8 @@
           "hispanic": null,
           "asian": null
         },
-        "shadow_deaths": 29,
-        "rank": 51,
+        "shadow_deaths": 7,
+        "rank": 40,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2744,9 +2744,9 @@
         "region": "OH: Northeast"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -2760,7 +2760,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 14,
+        "rank": 20,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2833,7 +2833,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 10,
+        "rank": 23,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2906,7 +2906,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 27,
+        "rank": 18,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -2980,7 +2980,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 1,
+        "rank": 7,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3054,8 +3054,8 @@
           "hispanic": 16.7,
           "asian": null
         },
-        "shadow_deaths": 8,
-        "rank": 36,
+        "shadow_deaths": 34,
+        "rank": 30,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3112,9 +3112,9 @@
         "region": "OR; ID: Western; WA: Southwest"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -3127,8 +3127,8 @@
           "hispanic": 16.3,
           "asian": 9.1
         },
-        "shadow_deaths": null,
-        "rank": 18,
+        "shadow_deaths": 43,
+        "rank": 34,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3203,7 +3203,7 @@
           "asian": 5.1
         },
         "shadow_deaths": null,
-        "rank": 15,
+        "rank": 16,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3278,7 +3278,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 28,
+        "rank": 8,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3337,7 +3337,7 @@
         "region": "PR"
       },
       "cms_status": {
-        "tier": 3,
+        "tier": 2,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -3353,7 +3353,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 55,
+        "rank": 27,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3425,8 +3425,8 @@
           "hispanic": 10.6,
           "asian": null
         },
-        "shadow_deaths": 410,
-        "rank": 53,
+        "shadow_deaths": 354,
+        "rank": 50,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3483,9 +3483,9 @@
         "region": "TN: Central and Eastern; GA: Northern; KY: Christian County; VA: Southwest"
       },
       "cms_status": {
-        "tier": 1,
+        "tier": 2,
         "cycle_year": 2023,
-        "at_risk": false
+        "at_risk": true
       },
       "metrics": {
         "donation_rate": null,
@@ -3498,8 +3498,8 @@
           "hispanic": 18.9,
           "asian": null
         },
-        "shadow_deaths": null,
-        "rank": 25,
+        "shadow_deaths": 85,
+        "rank": 33,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3574,8 +3574,8 @@
           "hispanic": null,
           "asian": null
         },
-        "shadow_deaths": 101,
-        "rank": 47,
+        "shadow_deaths": 223,
+        "rank": 55,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3634,7 +3634,7 @@
         "region": "TX: Northern and Southeast"
       },
       "cms_status": {
-        "tier": 2,
+        "tier": 3,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -3649,8 +3649,8 @@
           "hispanic": 14.6,
           "asian": 7.3
         },
-        "shadow_deaths": 267,
-        "rank": 40,
+        "shadow_deaths": 547,
+        "rank": 48,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3722,8 +3722,8 @@
           "hispanic": 8.6,
           "asian": 3.9
         },
-        "shadow_deaths": 291,
-        "rank": 50,
+        "shadow_deaths": 421,
+        "rank": 52,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3795,8 +3795,8 @@
           "hispanic": 14.6,
           "asian": 14.9
         },
-        "shadow_deaths": 33,
-        "rank": 24,
+        "shadow_deaths": 110,
+        "rank": 32,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3870,7 +3870,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 5,
+        "rank": 9,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -3930,7 +3930,7 @@
         "region": "VA: Most of VA; NC: Currituck County; WV: Northwest"
       },
       "cms_status": {
-        "tier": 3,
+        "tier": 2,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -3945,8 +3945,8 @@
           "hispanic": 14.7,
           "asian": 3.5
         },
-        "shadow_deaths": 186,
-        "rank": 49,
+        "shadow_deaths": 82,
+        "rank": 39,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -4005,7 +4005,7 @@
         "region": "WA: Most of WA; AK; ID: Northern; MT: MT"
       },
       "cms_status": {
-        "tier": 2,
+        "tier": 3,
         "cycle_year": 2023,
         "at_risk": true
       },
@@ -4020,8 +4020,8 @@
           "hispanic": 17.3,
           "asian": 11
         },
-        "shadow_deaths": 124,
-        "rank": 29,
+        "shadow_deaths": 357,
+        "rank": 47,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -4097,7 +4097,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 29,
+        "rank": 15,
         "discard_rates": {
           "kidney": null,
           "liver": null,
@@ -4170,7 +4170,7 @@
           "asian": null
         },
         "shadow_deaths": null,
-        "rank": 8,
+        "rank": 3,
         "discard_rates": {
           "kidney": null,
           "liver": null,
